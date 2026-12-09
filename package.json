@@ -1,0 +1,14 @@
+{
+  "name": "intelipro-bd-nube",
+  "version": "1.0.0",
+  "description": "Comercializadora InteliPro - integracion SQL Server -> MongoDB Atlas con JavaScript",
+  "private": true,
+  "scripts": {
+    "req01": "node req01_importar.js"
+  },
+  "dependencies": {
+    "dotenv": "^16.4.5",
+    "mongodb": "^6.9.0",
+    "mssql": "^11.0.1"
+  }
+}
